@@ -1,0 +1,19 @@
+# dependencies
+node_modules/
+
+# next.js
+.next/
+out/
+
+# build output
+dist/
+
+# reference files (downloaded site analysis, not part of the project)
+_ref/
+
+# misc
+.DS_Store
+*.log
+.env
+.env*.local
+.vercel
