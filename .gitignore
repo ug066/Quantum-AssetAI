@@ -17,3 +17,6 @@ _ref/
 .env
 .env*.local
 .vercel
+
+.vercel
+.env*
