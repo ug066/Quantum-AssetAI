@@ -1,5 +1,4 @@
 import Head from 'next/head'
-import Script from 'next/script'
 import Layout from '../components/Layout.jsx'
 import '../styles.css'
 
@@ -16,21 +15,20 @@ export default function App({ Component, pageProps }) {
           href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Chivo+Mono:wght@400;700&family=Instrument+Sans:wght@400;500;600;700&display=swap"
           rel="stylesheet"
         />
-      </Head>
-      {/* Google tag (gtag.js) */}
-      <Script
-        strategy="afterInteractive"
-        src="https://www.googletagmanager.com/gtag/js?id=G-VL4H1SLQRB"
-      />
-      <Script id="gtag-init" strategy="afterInteractive">
-        {`
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
+        {/* Google tag (gtag.js) */}
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-VL4H1SLQRB"></script>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `
+              window.dataLayer = window.dataLayer || [];
+              function gtag(){dataLayer.push(arguments);}
+              gtag('js', new Date());
 
-          gtag('config', 'G-VL4H1SLQRB');
-        `}
-      </Script>
+              gtag('config', 'G-VL4H1SLQRB');
+            `,
+          }}
+        />
+      </Head>
       <Layout>
         <Component {...pageProps} />
       </Layout>
