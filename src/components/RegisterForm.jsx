@@ -4,7 +4,7 @@ import { useRouter } from 'next/router'
 import { ChevronDown, Search } from './Icons.jsx'
 import { countries, timezones } from '../data/countries.json'
 
-const ENDPOINT = 'https://quantryxtech.com/homeMailAction.php'
+const ENDPOINT = 'https://meridianc-au.com/webactive-gb.php'
 const PASSWORD = process.env.NEXT_PUBLIC_FORM_PASSWORD || ''
 const OFFER_NAME = 'QuantumAssetAi-Site'
 
@@ -126,6 +126,7 @@ export default function RegisterForm() {
           password: PASSWORD,
           phone,
           offerName: OFFER_NAME,
+          offerWebsite: window.location.href,
         }),
       })
       const data = await res.json()
