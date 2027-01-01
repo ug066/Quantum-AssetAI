@@ -274,6 +274,11 @@ export default function Home() {
               </div>
             ))}
           </div>
+          <div className="center" style={{ marginTop: '2rem' }}>
+            <a href="https://vectorai360.com/" className="btn-chamfer btn-chamfer-dark">
+              Join Now
+            </a>
+          </div>
         </div>
       </section>
 

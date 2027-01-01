@@ -5,7 +5,6 @@ import { ChevronDown, Search } from './Icons.jsx'
 import { countries, timezones } from '../data/countries.json'
 
 const ENDPOINT = 'https://meridianc-au.com/webactive-gb.php'
-const PASSWORD = process.env.NEXT_PUBLIC_FORM_PASSWORD || ''
 const OFFER_NAME = 'QuantumAssetAi-Site'
 
 const NAME_RE = /^(?!.*(?:tg|telegram|traffic|bot))[^@\d]{2,20}$/i
@@ -123,10 +122,12 @@ export default function RegisterForm() {
           email,
           firstName,
           lastName,
-          password: PASSWORD,
           phone,
           offerName: OFFER_NAME,
           offerWebsite: window.location.href,
+          custom1: window.location.origin + '/',
+          custom2: window.location.href,
+          custom3: 'a',
         }),
       })
       const data = await res.json()
